@@ -1,0 +1,12 @@
+C:\Base de datos\Prueba Jensy Avellán\Prueba\Prueba\obj\Debug\Prueba.csproj.AssemblyReference.cache
+C:\Base de datos\Prueba Jensy Avellán\Prueba\Prueba\obj\Debug\Prueba.frmGestionProductos.resources
+C:\Base de datos\Prueba Jensy Avellán\Prueba\Prueba\obj\Debug\Prueba.MDIMenu.resources
+C:\Base de datos\Prueba Jensy Avellán\Prueba\Prueba\obj\Debug\Prueba.Properties.Resources.resources
+C:\Base de datos\Prueba Jensy Avellán\Prueba\Prueba\obj\Debug\Prueba.csproj.GenerateResource.cache
+C:\Base de datos\Prueba Jensy Avellán\Prueba\Prueba\obj\Debug\Prueba.csproj.CoreCompileInputs.cache
+C:\Base de datos\Prueba Jensy Avellán\Prueba\Prueba\bin\Debug\Prueba.exe.config
+C:\Base de datos\Prueba Jensy Avellán\Prueba\Prueba\bin\Debug\Prueba.exe
+C:\Base de datos\Prueba Jensy Avellán\Prueba\Prueba\bin\Debug\Prueba.pdb
+C:\Base de datos\Prueba Jensy Avellán\Prueba\Prueba\obj\Debug\Prueba.exe
+C:\Base de datos\Prueba Jensy Avellán\Prueba\Prueba\obj\Debug\Prueba.pdb
+C:\Base de datos\Prueba Jensy Avellán\Prueba\Prueba\obj\Debug\Prueba.exe.config
